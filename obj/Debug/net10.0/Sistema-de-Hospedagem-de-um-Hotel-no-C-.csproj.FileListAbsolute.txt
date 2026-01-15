@@ -1,0 +1,15 @@
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-de-Hospedagem-de-um-Hotel-no-C-\obj\Debug\net10.0\Sistema-de-Hospedagem-de-um-Hotel-no-C-.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-de-Hospedagem-de-um-Hotel-no-C-\obj\Debug\net10.0\Sistema-de-Hospedagem-de-um-Hotel-no-C-.AssemblyInfoInputs.cache
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-de-Hospedagem-de-um-Hotel-no-C-\obj\Debug\net10.0\Sistema-de-Hospedagem-de-um-Hotel-no-C-.AssemblyInfo.cs
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-de-Hospedagem-de-um-Hotel-no-C-\obj\Debug\net10.0\Sistema-de-Hospedagem-de-um-Hotel-no-C-.csproj.CoreCompileInputs.cache
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-de-Hospedagem-de-um-Hotel-no-C-\obj\Debug\net10.0\Sistema-de-Hospedagem-de-um-Hotel-no-C-.sourcelink.json
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-de-Hospedagem-de-um-Hotel-no-C-\bin\Debug\net10.0\Sistema-de-Hospedagem-de-um-Hotel-no-C-.exe
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-de-Hospedagem-de-um-Hotel-no-C-\bin\Debug\net10.0\Sistema-de-Hospedagem-de-um-Hotel-no-C-.deps.json
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-de-Hospedagem-de-um-Hotel-no-C-\bin\Debug\net10.0\Sistema-de-Hospedagem-de-um-Hotel-no-C-.runtimeconfig.json
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-de-Hospedagem-de-um-Hotel-no-C-\bin\Debug\net10.0\Sistema-de-Hospedagem-de-um-Hotel-no-C-.dll
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-de-Hospedagem-de-um-Hotel-no-C-\bin\Debug\net10.0\Sistema-de-Hospedagem-de-um-Hotel-no-C-.pdb
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-de-Hospedagem-de-um-Hotel-no-C-\obj\Debug\net10.0\Sistema-de-Hospedagem-de-um-Hotel-no-C-.dll
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-de-Hospedagem-de-um-Hotel-no-C-\obj\Debug\net10.0\refint\Sistema-de-Hospedagem-de-um-Hotel-no-C-.dll
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-de-Hospedagem-de-um-Hotel-no-C-\obj\Debug\net10.0\Sistema-de-Hospedagem-de-um-Hotel-no-C-.pdb
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-de-Hospedagem-de-um-Hotel-no-C-\obj\Debug\net10.0\Sistema-de-Hospedagem-de-um-Hotel-no-C-.genruntimeconfig.cache
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-de-Hospedagem-de-um-Hotel-no-C-\obj\Debug\net10.0\ref\Sistema-de-Hospedagem-de-um-Hotel-no-C-.dll
